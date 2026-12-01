@@ -6,9 +6,9 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
-  # Execução diária para detectar mudanças no site mesmo sem alterações no código dos testes.
+  # Execução mensal para detectar mudanças no site mesmo sem alterações no código dos testes.
   schedule:
-    - cron: '0 10 * * *'
+    - cron: '0 10 1 * *'
 
 jobs:
   testes:
